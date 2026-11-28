@@ -1,0 +1,48 @@
+﻿  movement.cpp
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(12,24): warning C4838: conversion from 'double' to 'float' requires a narrowing conversion
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(12,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(12,31): warning C4838: conversion from 'double' to 'float' requires a narrowing conversion
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(12,31): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(13,25): warning C4838: conversion from 'double' to 'float' requires a narrowing conversion
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(13,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(13,46): warning C4838: conversion from 'double' to 'float' requires a narrowing conversion
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\Line.h(13,46): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\object.h(38,54): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\object.h(42,59): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\object.h(46,59): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\World.h(21,61): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\World.h(27,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\World.h(37,121): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\World.h(37,74): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'movement.cpp')
+  
+C:\Users\holde\source\repos\Raylib\movement_sim\movement.cpp(33,3): warning C4551: function call missing argument list
+  movement.vcxproj -> C:\Users\holde\source\repos\Raylib\ARM64\Debug\movement.exe

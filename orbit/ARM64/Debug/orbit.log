@@ -1,0 +1,8 @@
+﻿  orbit.cpp
+C:\Users\holde\source\repos\Raylib\orbit\World.h(15,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'orbit.cpp')
+  
+C:\Users\holde\source\repos\Raylib\orbit\World.h(54,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'orbit.cpp')
+  
+  orbit.vcxproj -> C:\Users\holde\source\repos\Raylib\ARM64\Debug\orbit.exe
