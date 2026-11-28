@@ -1,5 +1,3 @@
-# raylib Projects
-
 A collection of my personal projects using the raylib graphics library.
 
 ## sand_sim
