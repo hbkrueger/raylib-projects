@@ -16,6 +16,7 @@ $$
 $$
 \frac{8}{\pi^2}\;\sum_{i=0}^{a}  \frac{sin(n\theta)}{n^2}, \quad n=2i+1
 $$
+
 Where $a\in[1,25]$ is the number of harmonics in the approximation.
 
 ## movement_sim
