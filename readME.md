@@ -46,9 +46,12 @@ At the moment, the mass scalar in `world.h` and time scalar in `body.h` need to 
 This second update will make the 3 Body Problem and Solar System run at 2,000,000x and 1000x real-time speed, respectively.
 
 The movement of the bodies is governed by the vector form of Newton's Law of Universal Gravitation:
+
 $$
 \mathbf{F}_{21} = -G\frac{m_1m_2}{|\mathbf{r}_{21}|^3}\mathbf{r}_{21}
-$$where
+$$
+
+where
 - $\mathbf{F}_{21}$ is the force applied on body 2 exerted by body 1
 - $G$ is the gravitational constant
 - $m_1$ and $m_2$ are the respective masses of bodies 1 and 2
