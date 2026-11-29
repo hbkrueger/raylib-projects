@@ -57,7 +57,7 @@ where
 - $\mathbf{r}_{21}=r_2-r_1$ is the displacement vector between bodies 1 and 2 
 
 ### Note:
-**movement_sim** and **orbit** use a custom `Vector_2D` header I created that allows for operations on 2-dimensional vectors.
+**movement_sim** and **orbit** use the custom `Vector_2D.h` header I created that allows for operations on 2-dimensional vectors.
 
 
 
